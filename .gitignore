@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build outputs
+PlateScanApp/android/app/build/
+PlateScanApp/android/build/
+PlateScanApp/android/.gradle/
+*.apk
+
+# Large files (consider using Git LFS for these)
+*.pt
+*.mp4
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env.local
+
+# Test outputs
+test_images/
+

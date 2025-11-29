@@ -1,0 +1,15 @@
+# PlateScanner Backend Requirements
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# ML/AI Dependencies
+ultralytics
+pytesseract
+
+# Image Processing
+opencv-python
+numpy
+Pillow
+
